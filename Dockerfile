@@ -27,8 +27,8 @@
 # =============================================================================
 FROM node:24-trixie-slim
 
-ARG PLAYWRIGHT_VERSION=1.64.1
-ARG GO_VERSION=1.27.2
+ARG PLAYWRIGHT_VERSION=1.66.1
+ARG GO_VERSION=1.27.5
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \
